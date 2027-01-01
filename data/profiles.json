@@ -1,0 +1,15 @@
+{
+  "isSample": false,
+  "updatedAt": "2027-01-01T18:39:35.120Z",
+  "me": {
+    "id": "me",
+    "name": "Me",
+    "isMe": true,
+    "handles": {
+      "leetcode": "",
+      "codechef": "",
+      "codeforces": ""
+    }
+  },
+  "competitors": []
+}
